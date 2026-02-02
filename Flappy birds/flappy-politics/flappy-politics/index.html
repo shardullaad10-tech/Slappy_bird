@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flappy vs Pipes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="title">Flappy vs Pipes</div>
+      <div class="hint">Space / Click / Tap to flap · R to restart · M to mute</div>
+    </header>
+
+    <main class="main">
+      <canvas id="game" width="420" height="640" aria-label="Game canvas"></canvas>
+
+      <div class="panel">
+        <div class="row">
+          <div class="label">High Score</div>
+          <div id="hiscore" class="value">0</div>
+        </div>
+        <div class="row">
+          <div class="label">Status</div>
+          <div id="status" class="value">Ready</div>
+        </div>
+        <div class="row">
+          <button id="btnStart" class="btn">Start</button>
+          <button id="btnRestart" class="btn secondary">Restart</button>
+        </div>
+        <p class="note">
+          This is a simple Flappy-style clone using HTML5 Canvas.
+          Characters are represented as neutral, cartoon-like labels (not realistic likeness).
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>Local-only demo · No external assets</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+
+</html>
